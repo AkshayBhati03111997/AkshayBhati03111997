@@ -2,7 +2,7 @@
 
 # Hi, I'm Akshay Bhati 👋
 
-### AI & Analytics Consultant · BI → Agentic AI · Automation Builder
+### AI & Analytics Consultant · BI to AI-First Architecture · Copilot Agents & Automation
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Akshay_Bhati-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akshay-bhati-b05711178/)
 [![Email](https://img.shields.io/badge/Email-akshay.bhati43%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akshay.bhati43@gmail.com)
@@ -48,6 +48,8 @@ A core part of how I manage complex, multi-domain delivery is designing **modula
 ---
 
 ## 🛠️ Tech Stack
+
+> *Core hands-on strengths: BI, solution architecture, Power Platform & Copilot agents. Python, SQL & Snowflake implementation is AI-assisted.*
 
 ### AI, LLMs & Agentic Tooling
 ![Claude](https://img.shields.io/badge/Claude-191919?style=flat-square&logo=anthropic&logoColor=white)
@@ -101,7 +103,7 @@ A core part of how I manage complex, multi-domain delivery is designing **modula
 <summary><strong>3. Migration Factory & Controls Gap-Assessment POCs</strong> — <em>EY</em></summary>
 <br>
 
-- **ACL-to-Snowflake Migration Factory (POC):** Architected a structured, repeatable migration pattern turning legacy scripted logic into modular Snowflake workflows with AI-assisted translation and documentation.
+- **Legacy Script-to-Snowflake Migration Factory (POC):** Architected a structured, repeatable migration pattern turning legacy audit/scripted logic into modular Snowflake workflows with AI-assisted translation and documentation.
 - **Controls & Gap-Assessment Framework (POC):** Built a review framework inspecting **codebase, logs, and architecture** together to verify whether required controls are in place and surface missing gaps before delivery.
 
 </details>
@@ -135,12 +137,12 @@ Independent, open-source repositories built for learning and experimentation *(n
 | :--- | :--- | :--- |
 | **[`log-analytics-dashboard`](https://github.com/AkshayBhati03111997/log-analytics-dashboard)** | Interactive Log Analytics app parsing JSONL/CSV/plain-text logs with KPIs, anomaly detection & Markdown incident reports *(synthetic data)* | `Python` `Pandas` `Streamlit` `Plotly` |
 | **[`Machine-Learning-Projects`](https://github.com/AkshayBhati03111997/Machine-Learning-Projects)** | Personal machine learning experiments and notebooks | `Python` `ML` |
-| **Agentic Dashboard-as-a-Service (`AgenticDAAS`)** *(private POC)* | Upload a dataset and get automated dashboard generation, chart configs, insights, predictions, telemetry & conversation memory via multi-agent orchestration (Azure App Service ready) | `Python` `Streamlit` `Multi-Agent AI` `Azure` |
-| **[`news-digest-app`](https://github.com/AkshayBhati03111997/news-digest-app)** *(next up)* | Personal news app aggregating and summarizing topics cleanly for quick daily reading | `Python` `AI` `Web App` |
-| **[`controls-gap-checker`](https://github.com/AkshayBhati03111997/controls-gap-checker)** *(planned)* | Checklist-driven reviewer that scans repo structure, logs & architecture notes to highlight missing control gaps | `Python` `Markdown` `AI` |
-| **[`ai-skills-playbook`](https://github.com/AkshayBhati03111997/ai-skills-playbook)** *(planned)* | Sanitized templates & patterns for building reusable SQL, Python, and workflow AI skills | `Markdown` `Python` `SQL` |
+| **Agentic Dashboard-as-a-Service (`AgenticDAAS`)** *(private POC)* | Personal POC exploring AI-assisted dashboard generation, charts, and Q&A over uploaded datasets *(built with AI coding tools)* | `Python` `Streamlit` `AI Tools` |
+| `news-digest-app` *(next up)* | Personal news app aggregating and summarizing topics cleanly for quick daily reading | `Python` `AI` `Web App` |
+| `controls-gap-checker` *(planned)* | Checklist-driven reviewer that scans repo structure, logs & architecture notes to highlight missing control gaps | `Python` `Markdown` `AI` |
+| `ai-skills-playbook` *(planned)* | Sanitized templates & patterns for building reusable SQL, Python, and workflow AI skills | `Markdown` `Python` `SQL` |
 
-> *Updating planned links as each repository goes live.*
+> *Links are added as each public repository goes live.*
 
 ---
 
@@ -161,7 +163,6 @@ Independent, open-source repositories built for learning and experimentation *(n
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=AkshayBhati03111997&show_icons=true&theme=tokyonight&hide_border=true" alt="Akshay's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkshayBhati03111997&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
 </div>
 
 ---
