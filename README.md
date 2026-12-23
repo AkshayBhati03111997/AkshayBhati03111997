@@ -124,6 +124,7 @@ Independent, open-source repositories built for learning and experimentation *(n
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| **[`log-analytics-dashboard`](https://github.com/AkshayBhati03111997/log-analytics-dashboard)** | Interactive Log Analytics app parsing JSONL/CSV/plain-text logs with KPIs, anomaly detection & Markdown incident reports *(synthetic data)* | `Python` `Pandas` `Streamlit` `Plotly` |
 | **[`Machine-Learning-Projects`](https://github.com/AkshayBhati03111997/Machine-Learning-Projects)** | Personal machine learning experiments and notebooks | `Python` `ML` |
 | **[`sql-chat-assistant`](https://github.com/AkshayBhati03111997/sql-chat-assistant)** *(planned)* | Natural-language Q&A app over CSV/SQLite datasets with generated SQL & charts | `Python` `Streamlit` `SQL` `LLM API` |
 | **[`doc-qa-rag-starter`](https://github.com/AkshayBhati03111997/doc-qa-rag-starter)** *(planned)* | Minimal RAG starter for chatting with personal PDFs/notes with citations | `Python` `Embeddings` `Streamlit` |
