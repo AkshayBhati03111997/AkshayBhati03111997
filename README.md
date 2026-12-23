@@ -89,16 +89,25 @@ A core part of how I manage complex, multi-domain delivery is designing **modula
 </details>
 
 <details>
-<summary><strong>2. Conversational BI: LLM-in-Power BI POC</strong> — <em>EY</em></summary>
+<summary><strong>2. Conversational BI: AI & Copilot Agent in Power BI (POC)</strong> — <em>EY</em></summary>
 <br>
 
-- Built an early proof-of-concept integrating an **LLM into Power BI** via **Power Automate**, enabling users to ask natural-language questions over reporting data.
-- Served as a hands-on bridge from traditional BI reporting into **NLP, LLM integration, and agentic workflows**.
+- Built POCs integrating an **LLM / Microsoft Copilot agent into Power BI** (including via **Power Automate**), enabling users to ask natural-language questions over reporting data.
+- Served as a hands-on bridge from traditional BI reporting into **NLP, Copilot agents, and agentic workflows**.
 
 </details>
 
 <details>
-<summary><strong>3. Financial & Operations Consulting Analytics</strong> — <em>EY</em></summary>
+<summary><strong>3. Migration Factory & Controls Gap-Assessment POCs</strong> — <em>EY</em></summary>
+<br>
+
+- **ACL-to-Snowflake Migration Factory (POC):** Architected a structured, repeatable migration pattern turning legacy scripted logic into modular Snowflake workflows with AI-assisted translation and documentation.
+- **Controls & Gap-Assessment Framework (POC):** Built a review framework inspecting **codebase, logs, and architecture** together to verify whether required controls are in place and surface missing gaps before delivery.
+
+</details>
+
+<details>
+<summary><strong>4. Financial & Operations Consulting Analytics</strong> — <em>EY</em></summary>
 <br>
 
 - Led a team of **2 associates** designing an end-to-end reporting workflow (still running in production) combining **financial, headcount, and efficiency** metrics for a consulting engagement.
@@ -107,7 +116,7 @@ A core part of how I manage complex, multi-domain delivery is designing **modula
 </details>
 
 <details>
-<summary><strong>4. Enterprise Operations Power BI Modernization</strong> — <em>TCS</em></summary>
+<summary><strong>5. Enterprise Operations Power BI Modernization</strong> — <em>TCS</em></summary>
 <br>
 
 - Led a team of **5–7 associates** from stakeholder discovery and business-logic alignment through delivery, upgrading legacy **Power BI** dashboards into enhanced, standardized metrics reports.
@@ -126,8 +135,8 @@ Independent, open-source repositories built for learning and experimentation *(n
 | :--- | :--- | :--- |
 | **[`log-analytics-dashboard`](https://github.com/AkshayBhati03111997/log-analytics-dashboard)** | Interactive Log Analytics app parsing JSONL/CSV/plain-text logs with KPIs, anomaly detection & Markdown incident reports *(synthetic data)* | `Python` `Pandas` `Streamlit` `Plotly` |
 | **[`Machine-Learning-Projects`](https://github.com/AkshayBhati03111997/Machine-Learning-Projects)** | Personal machine learning experiments and notebooks | `Python` `ML` |
-| **[`sql-chat-assistant`](https://github.com/AkshayBhati03111997/sql-chat-assistant)** *(planned)* | Natural-language Q&A app over CSV/SQLite datasets with generated SQL & charts | `Python` `Streamlit` `SQL` `LLM API` |
-| **[`doc-qa-rag-starter`](https://github.com/AkshayBhati03111997/doc-qa-rag-starter)** *(planned)* | Minimal RAG starter for chatting with personal PDFs/notes with citations | `Python` `Embeddings` `Streamlit` |
+| **[`news-digest-app`](https://github.com/AkshayBhati03111997/news-digest-app)** *(next up)* | Personal news app aggregating and summarizing topics cleanly for quick daily reading | `Python` `AI` `Web App` |
+| **[`controls-gap-checker`](https://github.com/AkshayBhati03111997/controls-gap-checker)** *(planned)* | Checklist-driven reviewer that scans repo structure, logs & architecture notes to highlight missing control gaps | `Python` `Markdown` `AI` |
 | **[`ai-skills-playbook`](https://github.com/AkshayBhati03111997/ai-skills-playbook)** *(planned)* | Sanitized templates & patterns for building reusable SQL, Python, and workflow AI skills | `Markdown` `Python` `SQL` |
 
 > *Updating planned links as each repository goes live.*
