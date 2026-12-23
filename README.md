@@ -21,13 +21,13 @@ I started my career as a **Business Intelligence (BI) specialist** — modeling 
 Today, I work at the intersection of **data platforms, AI-assisted engineering, and business automation** — building next-generation apps, conversational analytics POCs, and reusable **AI Skill systems** that help consulting and audit teams extract insights faster and work more efficiently.
 
 ```
-BI & SAP Reporting (TCS)  →  ML/DS Exploration  →  Optimized BI + LLM POC (EY)  →  Claude, Copilot, Snowflake Cortex (CoCo), Antigravity & Reusable Skills
+BI & Data Reporting  →  ML/DS Exploration  →  Optimized BI + LLM POC  →  Claude, Copilot, Snowflake Cortex (CoCo), Antigravity & Reusable Skills
 ```
 
 - 🧠 **How I Work With AI:** I'm an **AI-first architect and problem-solver** — I focus on **architecture, business logic, common-sense decision-making, and human judgment**, then direct **Claude & Claude Skills, Copilot, Snowflake Cortex & CoCo, and Google Antigravity** to accelerate implementation. I capture decisions, reasoning, and patterns inside **reusable AI skills** so LLMs stay consistent without re-explaining everything.
 - 🚀 **Google Antigravity in Daily Practice:** Big admirer and extensive daily user of **Google Antigravity** — relying on it across prototyping, automation workflows, personal apps, and portfolio building to turn ideas into working deliverables fast.
 - 🤖 **Copilot & Automation Builder:** Built custom **Microsoft Copilot agents** (for both workflow and personal productivity) and lightweight agent flows to automate repetitive tasks and boost day-to-day efficiency.
-- 🎯 **AI Enablement & ROI Focus:** I train consulting teams on practical AI adoption, run use-case brainstorming sessions, align **build / no-build** decisions with leadership, and ship lightweight workflows built for **minimum cost and maximum ROI**.
+- 🎯 **Where I'm Heading:** Growing toward **AI-first solution architecture** — combining **machine intelligence with human judgment** to design practical, high-ROI tools, train teams on real use cases, and share what I learn openly.
 - 🌱 **ML Foundations:** Hands-on exploration across **churn prediction, NLP, classification, CatBoost, and XGBoost** — bridging practical analytics with modern AI workflows.
 - 🤝 **Team & Delivery:** Experience guiding teams (2–7 associates) across requirements, architecture, Power BI/Dataflow optimization, and automated workflow delivery.
 - 🎓 **Education:** B.Tech in Computer Science & Engineering — *SRM Institute of Science and Technology (2016 – 2020)*
@@ -76,23 +76,23 @@ A core part of how I manage complex, multi-domain delivery is designing **modula
 
 ---
 
-## 💼 Selected Experience & Case Studies *(Anonymized)*
+## 🧩 What I've Built & Explored *(High-Level Highlights)*
 
-> *High-level summaries of past and current client-centric work shared safely without client names, proprietary logic, or confidential data.*
+> *A personal overview of projects, POCs, and problem spaces I've worked on — kept generic and high-level without employer names or confidential details.*
 
 <details open>
-<summary><strong>1. Next-Gen Audit & Risk Automation Apps</strong> — <em>EY | Current</em></summary>
+<summary><strong>1. Next-Gen Data & Automation Apps</strong></summary>
 <br>
 
 - Architected the end-to-end design of **next-generation automation apps** on **Snowflake (with Cortex AI)**, **Power Apps**, and **Power Automate**, directing AI tools to accelerate implementation while owning architectural decisions and business logic.
 - Translating complex business logic into automated bots and modular workflows, accelerated by AI coding tools and custom reusable **AI Skills** (SharePoint, Azure, SQL, Python).
-- Training consulting teams on practical AI use cases, facilitating **use-case discovery & brainstorming**, aligning **build / no-build** approvals with leadership, and deploying **agent flows & automation workflows** focused on **minimum cost and maximum ROI**.
-- Evolving from single-app delivery toward scalable, multi-app automation platforms.
+- Helping teams brainstorm practical AI use cases, evaluate **build / no-build** decisions, and ship lightweight **agent flows & automation workflows** focused on **minimum cost and maximum ROI**.
+- Evolving from single-app delivery toward scalable, multi-app automation patterns.
 
 </details>
 
 <details>
-<summary><strong>2. Conversational BI: AI & Copilot Agent in Power BI (POC)</strong> — <em>EY</em></summary>
+<summary><strong>2. Conversational BI: AI & Copilot Agent in Power BI (POC)</strong></summary>
 <br>
 
 - Built POCs integrating an **LLM / Microsoft Copilot agent into Power BI** (including via **Power Automate**), enabling users to ask natural-language questions over reporting data.
@@ -101,7 +101,7 @@ A core part of how I manage complex, multi-domain delivery is designing **modula
 </details>
 
 <details>
-<summary><strong>3. Migration Factory & Controls Gap-Assessment POCs</strong> — <em>EY</em></summary>
+<summary><strong>3. Migration Factory & Controls Gap-Assessment POCs</strong></summary>
 <br>
 
 - **Legacy Script-to-Snowflake Migration Factory (POC):** Architected a structured, repeatable migration pattern turning legacy audit/scripted logic into modular Snowflake workflows with AI-assisted translation and documentation.
@@ -110,20 +110,20 @@ A core part of how I manage complex, multi-domain delivery is designing **modula
 </details>
 
 <details>
-<summary><strong>4. Financial & Operations Consulting Analytics</strong> — <em>EY</em></summary>
+<summary><strong>4. Financial & Operations Analytics Workflow</strong></summary>
 <br>
 
-- Led a team of **2 associates** designing an end-to-end reporting workflow (still running in production) combining **financial, headcount, and efficiency** metrics for a consulting engagement.
+- Led a team of **2 associates** designing an end-to-end reporting workflow combining **financial, headcount, and efficiency** metrics.
 - Used **Power BI, Dataflows**, and **AI-assisted code optimization** to streamline complex transformations and improve maintainability.
 
 </details>
 
 <details>
-<summary><strong>5. Enterprise Operations Power BI Modernization</strong> — <em>TCS</em></summary>
+<summary><strong>5. Operations Power BI Modernization</strong></summary>
 <br>
 
 - Led a team of **5–7 associates** from stakeholder discovery and business-logic alignment through delivery, upgrading legacy **Power BI** dashboards into enhanced, standardized metrics reports.
-- Extracted operational data from **SAP** for the operations & tech side of the business *(client anonymized)*.
+- Extracted operational data from **SAP** for operations & tech reporting.
 - Sparked parallel self-learning in **Machine Learning & Data Science**.
 
 </details>
