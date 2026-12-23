@@ -139,7 +139,6 @@ Independent, open-source repositories built for learning and experimentation *(n
 | **[`log-analytics-dashboard`](https://github.com/AkshayBhati03111997/log-analytics-dashboard)** | Interactive Log Analytics app parsing JSONL/CSV/plain-text logs with KPIs, anomaly detection & Markdown incident reports *(synthetic data)* | `Python` `Pandas` `Streamlit` `Plotly` |
 | **[`Machine-Learning-Projects`](https://github.com/AkshayBhati03111997/Machine-Learning-Projects)** | Personal machine learning experiments and notebooks | `Python` `ML` |
 | **Agentic Dashboard-as-a-Service (`AgenticDAAS`)** *(private POC)* | Personal POC exploring AI-assisted dashboard generation, charts, and Q&A over uploaded datasets *(built with AI coding tools)* | `Python` `Streamlit` `AI Tools` |
-| `news-digest-app` *(next up)* | Personal news app aggregating and summarizing topics cleanly for quick daily reading | `Python` `AI` `Web App` |
 | `ai-skills-playbook` *(planned)* | Sanitized templates & patterns for building reusable SQL, Python, and workflow AI skills | `Markdown` `Python` `SQL` |
 
 > *Links are added as each public repository goes live.*
