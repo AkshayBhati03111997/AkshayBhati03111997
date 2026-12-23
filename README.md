@@ -49,7 +49,7 @@ A core part of how I manage complex, multi-domain delivery is designing **modula
 
 ## 🛠️ Tech Stack
 
-> *Core hands-on strengths: BI, solution architecture, Power Platform & Copilot agents. Python, SQL & Snowflake implementation is AI-assisted.*
+> *Core hands-on strengths: BI, solution architecture & Copilot agents. Python, SQL, Snowflake & Power Platform implementation is AI-assisted.*
 
 ### AI, LLMs & Agentic Tooling
 ![Claude](https://img.shields.io/badge/Claude-191919?style=flat-square&logo=anthropic&logoColor=white)
