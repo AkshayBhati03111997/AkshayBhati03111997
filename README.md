@@ -135,6 +135,7 @@ Independent, open-source repositories built for learning and experimentation *(n
 | :--- | :--- | :--- |
 | **[`log-analytics-dashboard`](https://github.com/AkshayBhati03111997/log-analytics-dashboard)** | Interactive Log Analytics app parsing JSONL/CSV/plain-text logs with KPIs, anomaly detection & Markdown incident reports *(synthetic data)* | `Python` `Pandas` `Streamlit` `Plotly` |
 | **[`Machine-Learning-Projects`](https://github.com/AkshayBhati03111997/Machine-Learning-Projects)** | Personal machine learning experiments and notebooks | `Python` `ML` |
+| **Agentic Dashboard-as-a-Service (`AgenticDAAS`)** *(private POC)* | Upload a dataset and get automated dashboard generation, chart configs, insights, predictions, telemetry & conversation memory via multi-agent orchestration (Azure App Service ready) | `Python` `Streamlit` `Multi-Agent AI` `Azure` |
 | **[`news-digest-app`](https://github.com/AkshayBhati03111997/news-digest-app)** *(next up)* | Personal news app aggregating and summarizing topics cleanly for quick daily reading | `Python` `AI` `Web App` |
 | **[`controls-gap-checker`](https://github.com/AkshayBhati03111997/controls-gap-checker)** *(planned)* | Checklist-driven reviewer that scans repo structure, logs & architecture notes to highlight missing control gaps | `Python` `Markdown` `AI` |
 | **[`ai-skills-playbook`](https://github.com/AkshayBhati03111997/ai-skills-playbook)** *(planned)* | Sanitized templates & patterns for building reusable SQL, Python, and workflow AI skills | `Markdown` `Python` `SQL` |
