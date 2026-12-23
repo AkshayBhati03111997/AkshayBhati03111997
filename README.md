@@ -21,11 +21,12 @@ I started my career as a **Business Intelligence (BI) specialist** — modeling 
 Today, I work at the intersection of **data platforms, AI-assisted engineering, and business automation** — building next-generation apps, conversational analytics POCs, and reusable **AI Skill systems** that help consulting and audit teams extract insights faster and work more efficiently.
 
 ```
-BI & SAP Reporting (TCS)  →  ML/DS Exploration  →  Optimized BI + LLM POC (EY)  →  Snowflake Cortex, Power Platform & Reusable AI Skills
+BI & SAP Reporting (TCS)  →  ML/DS Exploration  →  Optimized BI + LLM POC (EY)  →  Claude, Copilot, Snowflake Cortex (CoCo), Antigravity & Reusable Skills
 ```
 
-- 🧠 **How I Work With AI:** I'm an **AI-first architect and problem-solver** — I focus on **architecture, business logic, common-sense decision-making, and human judgment**, then direct AI tools (**Claude, Microsoft Copilot, GitHub Copilot, Gemini**) to accelerate implementation. I capture decisions, reasoning, and patterns inside **custom reusable AI skills** so LLMs stay consistent without re-explaining everything.
-- 🤖 **Copilot & Automation Builder:** Built custom **Microsoft Copilot agents** (for both workflow and personal productivity) and **Power Platform / agent flows** to automate repetitive tasks and boost day-to-day efficiency.
+- 🧠 **How I Work With AI:** I'm an **AI-first architect and problem-solver** — I focus on **architecture, business logic, common-sense decision-making, and human judgment**, then direct **Claude & Claude Skills, Copilot, Snowflake Cortex & CoCo, and Google Antigravity** to accelerate implementation. I capture decisions, reasoning, and patterns inside **reusable AI skills** so LLMs stay consistent without re-explaining everything.
+- 🚀 **Google Antigravity in Daily Practice:** Big admirer and extensive daily user of **Google Antigravity** — relying on it across prototyping, automation workflows, personal apps, and portfolio building to turn ideas into working deliverables fast.
+- 🤖 **Copilot & Automation Builder:** Built custom **Microsoft Copilot agents** (for both workflow and personal productivity) and lightweight agent flows to automate repetitive tasks and boost day-to-day efficiency.
 - 🎯 **AI Enablement & ROI Focus:** I train consulting teams on practical AI adoption, run use-case brainstorming sessions, align **build / no-build** decisions with leadership, and ship lightweight workflows built for **minimum cost and maximum ROI**.
 - 🌱 **ML Foundations:** Hands-on exploration across **churn prediction, NLP, classification, CatBoost, and XGBoost** — bridging practical analytics with modern AI workflows.
 - 🤝 **Team & Delivery:** Experience guiding teams (2–7 associates) across requirements, architecture, Power BI/Dataflow optimization, and automated workflow delivery.
